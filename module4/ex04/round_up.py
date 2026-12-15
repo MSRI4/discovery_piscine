@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import math as Math
+import math as m
 
 prompt = float(input("Give me a number : "))
-print(Math.ceil(prompt))
+print(m.ceil(prompt))
