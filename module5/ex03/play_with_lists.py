@@ -5,5 +5,5 @@ print(list1)
 set1 = set()
 for i in list1 :
     if i >5:
-        set1.add(i)
+        set1.add(i+2)
 print(set1)
