@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**AI‑Powered CTF Platform Takes Off as Graduation Project for Four Computer‑Science Students**</p>
+            <br>
+            <p>When four friends from the same university decided to blend artificial intelligence with cyber‑security, they set out to create a Capture‑the‑Flag (CTF) platform that can generate fresh challenges on the fly. Their ambition is not just to win competitions but to pioneer a new way of training hackers and defenders alike—using AI as the relentless question‑setter.</p>
+            <br>
+            <p>The venture began with a rigorous documentation phase, which the team describes as “the cornerstone of the project.” In this stage they drafted a comprehensive blueprint covering system architecture, data pipelines, AI model selection, and security controls. The document also maps out milestones, risk mitigation strategies, and a detailed testing regimen, ensuring every line of code will be guided by a clear, shared vision.</p>
+            <br>
+            <p>With the paperwork locked down, the squad moved into the technical phase, rolling out a functional prototype. Leveraging a fine‑tuned language model, the platform can craft novel binary exploitation, reverse‑engineering, and web‑puzzle challenges in real time, adjusting difficulty based on the participant’s performance. Early internal testing has already produced a sleek, responsive UI and a set of auto‑graded scoring mechanisms that keep the competition flowing without human oversight.</p>
+            <br>
+            <p>Beyond the code, the project serves as a live laboratory for the students’ emerging expertise. “We’re learning how to balance creativity with security, and how AI can both help and hinder defenders,” says team member **Yara Al‑Hussein**, who leads the model‑training effort. “Seeing the prototype come alive—complete with dynamic themes and adaptive challenges—confirms that we’re on the right track to reshape how CTFs are built and played.”</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Title:**</p>
+            <p>*Four Over‑Ambitious Undergraduates Draft a Blueprint for the World’s Most Mediocre AI‑Powered CTF Platform*</p>
+            <br>
+            <p>**Introduction:**</p>
+            <p>A quartet of students, armed with nothing more than optimism and a shared love of acronyms, have set out to create a capture‑the‑flag (CTF) website that will automatically generate new challenges via artificial intelligence. Their graduation project, billed as a novel fusion of AI and cybersecurity, promises to be as groundbreaking as the next required reading in a mandatory software‑engineering course.</p>
+            <br>
+            <p>**Body:**</p>
+            <br>
+            <p>The venture began with the universally lauded “Documentation Phase,” a stage the team describes as “the important brick” upon which the entire edifice will rest. In this phase the four friends painstakingly compiled a series of plans, details, and speculative diagrams that, according to their own internal metrics, constitute the definitive roadmap for the project—provided no one ever reads them.</p>
+            <br>
+            <p>With the paperwork finally in place, the group transitioned to the “Technical Phase,” wherein they intend to produce a working prototype. This stage is billed as the true test of their “real technical skills,” a phrase that appears to be a polite euphemism for “let’s see if the code actually runs without crashing.” The prototype, once unveiled, is expected to showcase a functional interface and a modest array of AI‑generated challenges.</p>
+            <br>
+            <p>The final deliverable, according to the team’s roadmap, will be a prototype that not only functions but also boasts an aesthetically pleasing theme. The designers assure observers that the visual polish will “make the idea strong,” a claim that implicitly acknowledges the idea’s otherwise tenuous structural integrity.</p>
+            <br>
+            <p>**Closing Quote:**</p>
+            <p>“One of us remarked that the documentation finally exists, because without it our code would have been just as comprehensible as a cryptic CTF puzzle,” said a team member, delivering the observation with the solemnity of a graduation speech.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>

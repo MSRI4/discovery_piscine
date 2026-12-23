@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="article-card">
+
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+
+            <div class="article-body">
+                        <p>**Title:**</p>
+        <p>*AI‑Powered CTF: Four Students Fuse Cyber‑Security and Machine Learning in a Ground‑Breaking Graduation Project*</p>
+        <br>
+        <p>**Introduction:**</p>
+        <p>When a quartet of university friends decided to blur the line between artificial intelligence and capture‑the‑flag hacking, they sparked a daring experiment that could reshape how we train the next generation of cyber‑defenders. Their roadmap begins with a meticulous documentation phase— the blueprint that will lock in every algorithm, challenge design, and security protocol before a single line of code is written. Once the plans are set, the real test begins: a sleek, AI‑driven prototype that generates fresh, on‑the‑fly CTF puzzles, proving that imagination and technical grit can co‑create the future of cyber‑learning.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+    </script>
+
+</body>
+</html>
