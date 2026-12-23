@@ -7,5 +7,5 @@ def add_one(value):
      
 
 print(number)
-print (add_one(number))
+add_one(number)
 print(number)
